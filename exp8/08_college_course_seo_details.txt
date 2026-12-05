@@ -1,0 +1,46 @@
+======================================================================
+EXPERIMENT NO. : 8
+TITLE          : Online College Course Page with Meta Tags and SEO
+SUBJECT        : Internet and Web Technology (IWT)
+CODE FILE      : 08_college_course_seo.html
+======================================================================
+
+AIM
+---
+To prepare an online college course webpage using suitable meta tags, favicon,
+page title, semantic elements, headings and basic SEO practices.
+
+CONCEPT / THEORY
+----------------
+  - Meta tags give information about the page to browsers and search
+    engines: charset, viewport, description, keywords, author.
+  - <title> is shown on the browser tab and in search results; favicon is
+    the small tab icon (<link rel="icon">).
+  - SEO (Search Engine Optimization) = making a page easier to find: unique
+    title, meta description, one <h1>, proper heading order, semantic tags.
+  - viewport meta makes the page mobile friendly.
+
+TAGS / PROPERTIES USED
+----------------------
+<meta charset>, <meta name=description/keywords/author/viewport>, <link
+rel=icon>, <title>, <header>, <nav>, <main>, <section>, <footer>
+
+DESCRIPTION OF THE CODE / PROCEDURE
+-----------------------------------
+ABC College Web Development Course page with a header and navigation, sections
+About, Syllabus and Enroll, and a footer. Meta tags and favicon are in the
+<head>.
+
+USE / APPLICATIONS
+------------------
+Every public website that wants better search ranking and a proper preview in
+search results.
+
+HOW TO RUN / NOTES
+------------------
+The favicon.ico file must be in the same folder for the icon to appear.
+
+CONCLUSION
+----------
+A search-engine-friendly course page was created using meta tags, favicon and
+semantic structure.

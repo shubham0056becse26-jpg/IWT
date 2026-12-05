@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Transform, Transition and Animation</title>
+<style>
+body { font-family: Arial, sans-serif; text-align: center; padding: 25px; }
+.card { width: 220px; margin: 25px auto; padding: 25px; background: #e8f0ff;
+        border-radius: 12px; transition: transform .4s, box-shadow .4s; }
+.card:hover { transform: translateY(-8px) scale(1.04); box-shadow: 0 10px 20px #0003; }
+button { padding: 12px 20px; border: 0; border-radius: 6px; background: #174a83; color: white;
+         transition: background .3s, transform .3s; }
+button:hover { background: #0b713d; transform: scale(1.08); }
+.moving { width: 65px; height: 65px; margin: 25px auto; background: #e58b28;
+          border-radius: 10px; animation: move 3s infinite alternate ease-in-out; }
+@keyframes move { from { transform: translateX(-90px) rotate(0); }
+                  to { transform: translateX(90px) rotate(180deg); } }
+</style>
+</head>
+<body>
+<h1>CSS Effects Demonstration</h1>
+<div class="card"><h2>Hover Card</h2><p>Move the pointer over this card.</p></div>
+<button type="button">Hover Button</button>
+<h2>Keyframe Animation</h2><div class="moving"></div>
+</body>
+</html>

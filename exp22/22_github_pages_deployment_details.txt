@@ -1,0 +1,42 @@
+======================================================================
+EXPERIMENT NO. : 22
+TITLE          : Deploying a Static Website on GitHub Pages
+SUBJECT        : Internet and Web Technology (IWT)
+CODE FILE      : 22_github_pages_deployment.html
+======================================================================
+
+AIM
+---
+To deploy a static website using GitHub Pages and make it available online.
+
+CONCEPT / THEORY
+----------------
+  - Static website = HTML/CSS/JS files with no server-side code.
+  - GitHub Pages is a free hosting service that publishes a repository as a
+    website: https://username.github.io/repository/
+  - Steps: create repository > upload files (index.html) > Settings > Pages
+    > Deploy from a branch > main / (root) > Save > open the URL.
+  - Version control with Git keeps a history of changes.
+
+TAGS / PROPERTIES USED
+----------------------
+GitHub repository, Git (add, commit, push), GitHub Pages settings, index.html,
+main branch
+
+DESCRIPTION OF THE CODE / PROCEDURE
+-----------------------------------
+The page itself lists the deployment steps in an ordered list and is ready to
+be uploaded and hosted.
+
+USE / APPLICATIONS
+------------------
+Hosting portfolios, college projects and documentation for free.
+
+HOW TO RUN / NOTES
+------------------
+Rename the file to index.html if you want it to open directly at the Pages
+URL.
+
+CONCLUSION
+----------
+The static website was published online using GitHub Pages.

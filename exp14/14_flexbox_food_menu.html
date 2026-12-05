@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Menu - Flexbox</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #fff8ef; }
+header { text-align: center; padding: 25px; background: #8b2e16; color: white; }
+.menu { display: flex; flex-wrap: wrap; justify-content: center; align-items: stretch;
+        gap: 20px; padding: 25px; }
+.item { flex: 1 1 220px; max-width: 280px; padding: 18px; background: white;
+        border-radius: 10px; box-shadow: 0 2px 8px #0002; text-align: center; }
+.food { font-size: 48px; }
+.price { color: #8b2e16; font-weight: bold; }
+</style>
+</head>
+<body>
+<header><h1>College Food Corner</h1><p>Our Popular Menu</p></header>
+<main class="menu">
+  <article class="item"><div class="food">🍕</div><h2>Pizza</h2><p>Cheese and vegetable pizza</p><p class="price">₹150</p></article>
+  <article class="item"><div class="food">🍔</div><h2>Burger</h2><p>Fresh vegetable burger</p><p class="price">₹90</p></article>
+  <article class="item"><div class="food">🥪</div><h2>Sandwich</h2><p>Grilled cheese sandwich</p><p class="price">₹70</p></article>
+  <article class="item"><div class="food">🥤</div><h2>Cold Coffee</h2><p>Chilled coffee drink</p><p class="price">₹80</p></article>
+</main>
+</body>
+</html>

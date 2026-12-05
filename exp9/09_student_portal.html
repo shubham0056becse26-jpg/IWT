@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Portal | Pure HTML</title>
+</head>
+<body>
+  <h2>Student Portal Dashboard</h2>
+  <!-- Navigation Menu Section -->
+  <p>
+    <a href="#academic">Academic Info</a> |
+    <a href="#courses">My Courses</a> |
+    <a href="#feedback">Submit Feedback</a>
+  </p>
+  <hr>
+  <!-- Section 1: Academic Info -->
+  <div id="info">
+    <h3>Welcome, Mr.Shubham</h3>
+    <p>Roll Number: 2610990056</p>
+    <p>Current SEMESTER: First</p>
+    <p>Attendance: 80%</p>
+  </div>
+  <hr>
+  <!-- Section 2: Course List -->
+  <div id="courses">
+  <h3>Registered Courses</h3>
+  <table border="1" cellpadding="5" cellspacing="0">
+     <tr>
+        <th>Subject Code</th>
+        <th>Subject Name</th>
+        <th>Status</th>
+     </tr>
+     <tr>
+        <td>CS-101</td>
+        <td>Web Technologies</td>
+        <td>Active</td>
+     </tr>
+     <tr>
+        <td>CS-102</td>
+        <td>SPC</td>
+        <td>Active</td>
+     </tr>
+     <tr>
+        <td>CS-103</td>
+        <td>LAC</td>
+        <td>Active</td>
+     </tr>
+     <tr>
+        <td>CS-104</td>
+        <td>FCS</td>
+        <td>Active</td>
+     </tr>
+  </table>
+</div>
+<hr>
+<!-- Section 3: Feedback Form -->
+<div id="feedback">
+  <h3>Helpdesk & Feedback Form</h3>
+  <form action="#" method="get">
+     <p>
+       <label>Issue Type:</label><br>
+       <select required>
+          <option value="">-- Select One --</option>
+            <option value="exam">Exam Registration</option>
+            <option value="fees">Fee Query</option>
+         </select>
+       </p>
+       <p>
+         <label>Your Message:</label><br>
+         <input type="text" placeholder="Describe your issue here..." required>
+       </p>
+       <p>
+          <button type="submit">Submit Request</button>
+       </p>
+    </form>
+  </div>
+</body>
+</html>

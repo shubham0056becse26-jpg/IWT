@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Registration with Validation</title>
+</head>
+<body>
+ <h1>Student Registration (with Validation)</h1>
+ <form action="#" method="post">
+  Name: <input type="text" name="name" required minlength="3"
+maxlength="30"><br><br>
+  Email: <input type="email" name="email" required><br><br>
+  Password: <input type="password" name="pass" required minlength="6"
+maxlength="15"><br><br>
+  Mobile: <input type="text" name="mobile" required pattern="[0-9]{10}"
+           title="Enter a 10 digit mobile number"><br><br>
+  Age: <input type="number" name="age" min="17" max="30" required><br><br>
+  Date of Birth: <input type="date" name="dob" required><br><br>
+  Gender:
+  <input type="radio" name="gender" value="male" required> Male
+  <input type="radio" name="gender" value="female"> Female<br><br>
+  Course:
+  <select name="course" required>
+   <option value="">--Select--</option>
+   <option>B.Tech</option>
+   <option>BCA</option>
+  </select><br><br>
+  <input type="checkbox" required> I agree to the terms<br><br>
+  <button type="submit">Register</button>
+ </form>
+</body>
+</html>

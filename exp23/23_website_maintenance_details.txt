@@ -1,0 +1,42 @@
+======================================================================
+EXPERIMENT NO. : 23
+TITLE          : Website Maintenance: Updating and Checking a Webpage
+SUBJECT        : Internet and Web Technology (IWT)
+CODE FILE      : 23_website_maintenance.html
+======================================================================
+
+AIM
+---
+To perform basic website maintenance by updating content, checking links,
+validating code, and testing accessibility and responsiveness.
+
+CONCEPT / THEORY
+----------------
+  - Website maintenance = regularly updating content, fixing broken links,
+    validating HTML/CSS, checking accessibility, testing on mobile/desktop
+    and keeping backups.
+  - A maintenance checklist makes the work systematic.
+  - Tools: W3C Validators, DevTools, Lighthouse.
+
+TAGS / PROPERTIES USED
+----------------------
+<header>, <main>, <section>, <ul>, <a href="#contact">, <footer>, internal CSS
+(border, padding, border-radius)
+
+DESCRIPTION OF THE CODE / PROCEDURE
+-----------------------------------
+College Website page with a Latest Notice section, a Maintenance Checklist
+(update content, check links, validate code, test keyboard/alt text, check
+layouts) and Contact details.
+
+USE / APPLICATIONS
+------------------
+Keeping real websites correct, secure, fast and up-to-date after launch.
+
+HOW TO RUN / NOTES
+------------------
+Open the .html file in any browser.
+
+CONCLUSION
+----------
+The importance and basic steps of website maintenance were demonstrated.

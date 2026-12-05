@@ -1,0 +1,44 @@
+======================================================================
+EXPERIMENT NO. : 24
+TITLE          : Responsive College Website Mini Project (College Connect)
+SUBJECT        : Internet and Web Technology (IWT)
+CODE FILE      : 24_responsive_website_mini_project.html
+======================================================================
+
+AIM
+---
+To design and develop a complete responsive website as a mini project using
+HTML5, CSS3 and Bootstrap.
+
+CONCEPT / THEORY
+----------------
+  - Combines everything learnt: semantic HTML, forms and validation, SEO
+    meta tags, accessibility labels, custom CSS and the Bootstrap
+    grid/navbar.
+  - Hero section with gradient background (linear-gradient) and call-to-
+    action button.
+  - Three feature cards in a responsive grid (col-12 col-md-4) and a contact
+    form with Bootstrap form classes.
+
+TAGS / PROPERTIES USED
+----------------------
+Bootstrap 5.3.3, navbar, hero (linear-gradient), container, row/col, g-4,
+form-control, btn, <section>, <article>, <footer>, meta description
+
+DESCRIPTION OF THE CODE / PROCEDURE
+-----------------------------------
+College Connect website with a navbar, hero section, About Us, Our Features
+(Courses, Campus, Support), Contact Us form and a footer.
+
+USE / APPLICATIONS
+------------------
+Real college/company/portfolio websites; final project of the IWT course.
+
+HOW TO RUN / NOTES
+------------------
+Needs an internet connection for Bootstrap CDN.
+
+CONCLUSION
+----------
+A complete responsive website was developed by combining HTML5, CSS3 and
+Bootstrap.

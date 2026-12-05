@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive News Portal</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; font-size: 1rem; }
+header { background: #12345a; color: white; padding: 1.5rem 5vw; }
+nav { display: flex; flex-wrap: wrap; gap: 1rem; background: #e8eef5; padding: 1rem 5vw; }
+nav a { color: #12345a; text-decoration: none; }
+.layout { display: grid; grid-template-columns: 2fr 1fr; gap: 2vw; padding: 2rem 5vw; }
+article, aside { padding: 1.2rem; background: #f4f6f8; border-radius: 8px; }
+img { max-width: 100%; height: auto; }
+@media (max-width: 700px) {
+  .layout { grid-template-columns: 1fr; }
+  header { padding: 1rem 4vw; }
+  nav { flex-direction: column; }
+}
+</style>
+</head>
+<body>
+<header><h1>Campus News</h1><p>News and updates from our college</p></header>
+<nav><a href="#latest">Latest</a><a href="#campus">Campus</a><a href="#sports">Sports</a></nav>
+<main class="layout">
+  <article id="latest"><h2>Annual Tech Fest Announced</h2>
+    <p>The college will organize its annual technology festival next month. Students can register through the student portal.</p>
+    <p>Resize the browser window to see this page adapt to mobile, tablet, and desktop screens.</p>
+  </article>
+  <aside><h2>Quick Updates</h2><ul><li>Exam timetable released</li><li>Library hours updated</li><li>Sports registrations open</li></ul></aside>
+</main>
+</body>
+</html>

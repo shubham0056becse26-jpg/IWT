@@ -1,0 +1,42 @@
+======================================================================
+EXPERIMENT NO. : 19
+TITLE          : Student Portal using Bootstrap Components
+SUBJECT        : Internet and Web Technology (IWT)
+CODE FILE      : 19_bootstrap_student_portal.html
+======================================================================
+
+AIM
+---
+To build a student portal interface using Bootstrap Navbar, responsive
+navigation, forms, buttons, cards and grid components.
+
+CONCEPT / THEORY
+----------------
+  - Navbar: navbar-expand-lg shows a full menu on large screens and a toggle
+    (hamburger) button on small screens via the collapse plugin.
+  - Cards (.card, .card-body) group information; list-group shows lists.
+  - Form classes: form-label, form-control; Buttons: btn btn-primary.
+  - Grid classes arrange cards side by side on medium and bigger screens.
+
+TAGS / PROPERTIES USED
+----------------------
+Bootstrap 5.3.3 (CSS + JS bundle), navbar, navbar-toggler, collapse, card,
+list-group, form-control, btn, row/col, data-bs-toggle
+
+DESCRIPTION OF THE CODE / PROCEDURE
+-----------------------------------
+Student Portal with a responsive navbar, two cards (Attendance 85%, Semester
+1st), a My Courses list and a Feedback form.
+
+USE / APPLICATIONS
+------------------
+Student/employee portals, admin dashboards, company websites.
+
+HOW TO RUN / NOTES
+------------------
+Needs an internet connection (Bootstrap CDN). The navbar toggle works only
+because the JS bundle is loaded.
+
+CONCLUSION
+----------
+A responsive student portal was created using Bootstrap components.

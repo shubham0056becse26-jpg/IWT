@@ -1,0 +1,48 @@
+======================================================================
+EXPERIMENT NO. : 10
+TITLE          : Accessible University Webpage
+SUBJECT        : Internet and Web Technology (IWT)
+CODE FILE      : 10_accessible_university_webpage.html
+======================================================================
+
+AIM
+---
+To improve the college/student webpage using semantic HTML elements,
+meaningful labels, alternative text for images, accessible form controls,
+keyboard-friendly navigation and accessibility features.
+
+CONCEPT / THEORY
+----------------
+  - Accessibility (a11y) = making the website usable by everyone, including
+    people using screen readers or only a keyboard.
+  - alt text describes images; <label for="id"> links a label with its input
+    so screen readers and clicking work properly.
+  - aria-label gives a name to a navigation region; lang on <html> helps
+    screen readers pronounce text correctly.
+  - Semantic elements and real links/buttons are keyboard focusable (Tab
+    key) by default.
+
+TAGS / PROPERTIES USED
+----------------------
+<header>, <nav aria-label>, <main>, <section>, <img alt>, <label for>, id,
+<input required>, <select>, <footer>, lang
+
+DESCRIPTION OF THE CODE / PROCEDURE
+-----------------------------------
+Chitkara University page with accessible navigation, an image with alt text,
+and a registration form whose fields all have labels connected by for/id.
+
+USE / APPLICATIONS
+------------------
+Government/education/corporate sites that must follow accessibility guidelines
+(WCAG).
+
+HOW TO RUN / NOTES
+------------------
+Keep Punjab.jpg in the same folder for the image. Test by navigating with the
+Tab key.
+
+CONCLUSION
+----------
+An accessible webpage with proper labels, alt text and keyboard-friendly
+structure was created.

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pseudo Classes and Elements</title>
+<style>
+body { font-family: Arial, sans-serif; padding: 25px; }
+nav a { display: inline-block; padding: 10px 14px; color: #164a83; text-decoration: none; }
+nav a:hover { background: #164a83; color: white; }
+nav a:focus { outline: 3px solid orange; }
+li:first-child { color: #168044; font-weight: bold; }
+li:nth-child(even) { background: #edf3fa; }
+.note::before { content: "NOTE: "; color: #b23b2a; font-weight: bold; }
+.note::after { content: " ✓"; color: green; }
+h1::after { content: ""; display: block; width: 90px; height: 4px; background: #164a83; margin-top: 8px; }
+</style>
+</head>
+<body>
+<h1>College Information</h1>
+<nav><a href="#about">About</a><a href="#courses">Courses</a><a href="#contact">Contact</a></nav>
+<h2 id="courses">Available Courses</h2>
+<ul><li>Computer Science</li><li>Information Technology</li><li>Electronics</li><li>Mechanical</li></ul>
+<p class="note">Admissions are open for the new academic session.</p>
+</body>
+</html>

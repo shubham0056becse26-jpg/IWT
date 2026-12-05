@@ -1,0 +1,48 @@
+======================================================================
+EXPERIMENT NO. : 15
+TITLE          : Responsive News Portal using Media Queries
+SUBJECT        : Internet and Web Technology (IWT)
+CODE FILE      : 15_responsive_news_portal.html
+======================================================================
+
+AIM
+---
+To create a responsive news portal that works across mobile phones, tablets
+and desktops using viewport units, relative units, breakpoints and media
+queries.
+
+CONCEPT / THEORY
+----------------
+  - Responsive design = one page that adapts to every screen size.
+  - Viewport meta tag + relative units (rem, %, fr) + viewport units (vw)
+    keep sizes flexible.
+  - Media query @media (max-width: 700px) applies different CSS at a
+    breakpoint.
+  - CSS Grid (grid-template-columns: 2fr 1fr) makes a two-column layout that
+    becomes one column on mobile; img {max-width:100%} keeps images inside
+    the screen.
+
+TAGS / PROPERTIES USED
+----------------------
+<meta viewport>, rem, vw, fr, display: grid, grid-template-columns, display:
+flex, @media (max-width), max-width: 100%
+
+DESCRIPTION OF THE CODE / PROCEDURE
+-----------------------------------
+Campus News page with header, navigation, a main article and a Quick Updates
+sidebar. Below 700px the layout switches to a single column and the nav
+becomes vertical.
+
+USE / APPLICATIONS
+------------------
+All modern websites, since most visitors use phones.
+
+HOW TO RUN / NOTES
+------------------
+Resize the browser or use DevTools device mode (Ctrl+Shift+M) to see the
+change.
+
+CONCLUSION
+----------
+A layout that adapts to mobile, tablet and desktop was created using media
+queries and relative units.

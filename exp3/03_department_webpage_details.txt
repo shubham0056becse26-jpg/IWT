@@ -1,0 +1,47 @@
+======================================================================
+EXPERIMENT NO. : 3
+TITLE          : Department Webpage using Semantic HTML5 Elements
+SUBJECT        : Internet and Web Technology (IWT)
+CODE FILE      : 03_department_webpage.html
+======================================================================
+
+AIM
+---
+To build a department webpage using semantic HTML5 elements such as <header>,
+<nav>, <section>, <article>, <aside> and <footer>.
+
+CONCEPT / THEORY
+----------------
+  - Semantic elements describe the meaning of the content, not just its
+    look.
+  - <header> = top/intro area, <nav> = navigation links, <main> = main
+    content, <section> = thematic group, <aside> = side content, <footer> =
+    bottom information.
+  - Semantic tags improve readability, SEO and accessibility compared with
+    using only <div>.
+  - Internal links (href="#id") jump to sections of the same page.
+
+TAGS / PROPERTIES USED
+----------------------
+<header>, <nav>, <main>, <section>, <aside>, <footer>, <div>, <h1>-<h3>, <ul>,
+<a href="#id">, &copy;
+
+DESCRIPTION OF THE CODE / PROCEDURE
+-----------------------------------
+Department of Computer Science page with header, navigation (About, Programs,
+News, Contact), main sections (About, Academic Programs), a sidebar of
+Important Deadlines and Quick Links, and a footer.
+
+USE / APPLICATIONS
+------------------
+College/department websites, blogs and news sites where the page layout has
+clear regions.
+
+HOW TO RUN / NOTES
+------------------
+Open the .html file in any browser.
+
+CONCLUSION
+----------
+A well-structured department webpage was created using semantic HTML5
+elements.

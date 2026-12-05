@@ -1,0 +1,48 @@
+======================================================================
+EXPERIMENT NO. : 7
+TITLE          : Registration Form with HTML5 Validation
+SUBJECT        : Internet and Web Technology (IWT)
+CODE FILE      : 07_registration_validation.html
+======================================================================
+
+AIM
+---
+To enhance the student registration form by implementing HTML5 validation
+using required, pattern, min, max, minlength, maxlength, email and other
+appropriate attributes.
+
+CONCEPT / THEORY
+----------------
+  - HTML5 validates input in the browser before the form is submitted,
+    without JavaScript.
+  - required = must be filled; minlength/maxlength = text length limits;
+    min/max = number range.
+  - type="email" checks email format; type="number" and type="date" restrict
+    the input type.
+  - pattern uses a regular expression (e.g. [0-9]{10} = exactly 10 digits);
+    title shows the hint message.
+
+TAGS / PROPERTIES USED
+----------------------
+required, minlength, maxlength, min, max, pattern, title,
+type=email/number/date/password, required checkbox
+
+DESCRIPTION OF THE CODE / PROCEDURE
+-----------------------------------
+Name (3-30 chars), Email, Password (6-15 chars), Mobile (10 digits), Age
+(17-30), Date of Birth, Gender, Course (must select) and a mandatory 'I agree
+to the terms' checkbox. Browser shows an error if any rule is broken.
+
+USE / APPLICATIONS
+------------------
+Preventing wrong or empty data on sign-up forms; reduces server load and
+improves user experience.
+
+HOW TO RUN / NOTES
+------------------
+Open the .html file and try submitting wrong data to see the validation
+messages.
+
+CONCLUSION
+----------
+Client-side form validation was implemented using HTML5 attributes only.

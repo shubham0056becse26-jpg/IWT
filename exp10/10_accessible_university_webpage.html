@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University Student Webpage</title>
+</head>
+<body>
+  <header>
+    <h1>CHITKARA UNIVERSITY</h1>
+    <p>Welcome to our University website</p>
+  </header>
+  <nav aria-label="Main Navigation">
+    <a href="https://www.chitkara.edu.in/">Home</a> |
+    <a href="https://www.chitkara.edu.in/cbs/about-chitkara-university/">About</a> |
+    <a href="https://www.chitkara.edu.in/admissions/admission-helpline/">Contact</a>
+  </nav>
+  <main>
+    <section id="home">
+      <h2>Home</h2>
+      <img src="./Punjab.jpg" alt="College View" width="200">
+      <p>Welcome to Chitkara University. We provide quality education to students.</p>
+    </section>
+    <section id="about">
+      <h2>About Us</h2>
+      <p>Our University offers various courses and learning opportunities.</p>
+    </section>
+    <section id="contact">
+      <h2>Student Registration Form</h2>
+      <form>
+        <label for="name">Student Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+        <label for="course">Select Course:</label>
+        <select id="course" name="course">
+          <option value="btech">B.Tech</option>
+          <option value="bca">BCA</option>
+          <option value="bsc">B.Sc</option>
+        </select>
+        <br><br>
+        <button type="submit">Register</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Chitkara University. All rights reserved.</p>
+  </footer>
+</body>
+</html>

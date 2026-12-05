@@ -1,0 +1,45 @@
+======================================================================
+EXPERIMENT NO. : 20
+TITLE          : HTML and CSS Debugging and Validation
+SUBJECT        : Internet and Web Technology (IWT)
+CODE FILE      : 20_html_css_debugging.html
+======================================================================
+
+AIM
+---
+To identify and correct errors in a website developed using HTML5 and CSS3
+(misaligned elements, broken links, HTML/CSS errors) using Browser Developer
+Tools, and validate the corrected code.
+
+CONCEPT / THEORY
+----------------
+  - Debugging = finding and fixing errors. DevTools (F12): Elements tab
+    shows the DOM, Styles panel shows applied/overridden CSS, Console shows
+    errors.
+  - Common errors: unclosed or wrongly nested tags, wrong href/id, wrong CSS
+    property or missing semicolon, wrong alignment values.
+  - Validation tools: W3C HTML Validator and W3C CSS Validator check the
+    code against standards.
+
+TAGS / PROPERTIES USED
+----------------------
+Browser DevTools (Elements, Styles, Console), W3C Validator, correct links
+(#about, #courses), aria-label, margin: auto, max-width
+
+DESCRIPTION OF THE CODE / PROCEDURE
+-----------------------------------
+This is the corrected version: working navigation links to About and Courses
+sections, properly aligned centred content, valid structure and a styled
+button.
+
+USE / APPLICATIONS
+------------------
+Maintaining and fixing real websites, code quality checks before deployment.
+
+HOW TO RUN / NOTES
+------------------
+Validate at validator.w3.org and jigsaw.w3.org/css-validator.
+
+CONCLUSION
+----------
+Errors were found with DevTools, corrected and validated successfully.

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive College Event</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #222; }
+header { padding: 35px 5vw; background: #182d50; color: white; text-align: center; }
+main { max-width: 1000px; margin: auto; padding: 25px; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 15px; }
+figure { margin: 0; background: #f0f3f8; border-radius: 8px; overflow: hidden; }
+figure img { display: block; width: 100%; height: 150px; object-fit: cover; }
+figcaption { padding: 10px; }
+.event-banner { padding: 22px; margin: 20px 0; background: #e8efff; border-radius: 8px; }
+</style>
+</head>
+<body>
+<header><h1>Annual College Event</h1><p>Technology, culture, and creativity</p></header>
+<main>
+  <section class="event-banner"><h2>Campus Fest 2026</h2><p>Join workshops, performances, and student activities.</p></section>
+  <h2>Event Gallery</h2>
+  <div class="gallery">
+    <figure><img loading="lazy" src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=700" alt="Audience at a conference"><figcaption>Conference</figcaption></figure>
+    <figure><img loading="lazy" src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=700" alt="Live music event"><figcaption>Live Music</figcaption></figure>
+    <figure><img loading="lazy" src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=700" alt="Students working together"><figcaption>Student Activities</figcaption></figure>
+  </div>
+  <p>Images use lazy loading and responsive sizing to reduce unnecessary loading and fit different screens.</p>
+</main>
+</body>
+</html>

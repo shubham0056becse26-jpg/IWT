@@ -1,0 +1,43 @@
+======================================================================
+EXPERIMENT NO. : 5
+TITLE          : College Event Webpage with Image, Audio and Video
+SUBJECT        : Internet and Web Technology (IWT)
+CODE FILE      : 05_college_event.html
+======================================================================
+
+AIM
+---
+To create a college event webpage incorporating images, audio and video using
+appropriate HTML5 elements and attributes.
+
+CONCEPT / THEORY
+----------------
+  - <img> shows images; src = path, alt = alternate text, width = size.
+  - <audio controls> adds an audio player; <video controls> adds a video
+    player.
+  - <source> gives the file and its type (audio/mpeg, video/mp4); text
+    inside the tag is the fallback for old browsers.
+  - The poster attribute shows a preview image before the video plays.
+
+TAGS / PROPERTIES USED
+----------------------
+<img>, <audio>, <video>, <source>, attributes: src, alt, width, controls,
+poster, type
+
+DESCRIPTION OF THE CODE / PROCEDURE
+-----------------------------------
+The Annual College Fest 2026 page shows an event poster image, a song with an
+audio player and a highlights video with a video player.
+
+USE / APPLICATIONS
+------------------
+Event pages, music/video websites, e-learning content, media galleries.
+
+HOW TO RUN / NOTES
+------------------
+Keep poster.png, song.mp3 and video.mp4 in the same folder as the HTML file,
+otherwise the media will not load.
+
+CONCLUSION
+----------
+Images, audio and video were embedded using HTML5 multimedia elements.
