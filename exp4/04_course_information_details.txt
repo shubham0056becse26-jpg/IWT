@@ -1,17 +1,11 @@
-======================================================================
 EXPERIMENT NO. : 4
 TITLE          : Course Information Webpage (Lists, Tables, Links)
-SUBJECT        : Internet and Web Technology (IWT)
-CODE FILE      : 04_course_information.html
-======================================================================
 
-AIM
----
-To develop a course information webpage using ordered and unordered lists,
+
+AIM --- To develop a course information webpage using ordered and unordered lists,
 nested lists, tables, hyperlinks and navigation links.
 
 CONCEPT / THEORY
-----------------
   - <ul> = unordered (bullet) list, <ol> = ordered (numbered) list, <li> =
     list item.
   - Nested list = a list placed inside a <li> (e.g. B.Tech > Computer
@@ -21,26 +15,13 @@ CONCEPT / THEORY
   - Hyperlinks: internal (#id), external (https://) and email (mailto:).
 
 TAGS / PROPERTIES USED
-----------------------
+------
 <ul>, <ol>, <li>, nested <ul>, <table>, <tr>, <th>, <td>, <a href>, mailto:,
 id attribute
 
-DESCRIPTION OF THE CODE / PROCEDURE
------------------------------------
+DESCRIPTION OF THE CODE / PROCEDURE ---
 Navigation links at the top jump to Courses, Timetable and Contact. Courses
 are shown in a nested list, admission steps in an ordered list, the timetable
 in a table and contact info through a website link and an email link.
 
-USE / APPLICATIONS
-------------------
-Course lists, timetables, price lists, schedules and any structured data on
-websites.
 
-HOW TO RUN / NOTES
-------------------
-Open the .html file in any browser.
-
-CONCLUSION
-----------
-Lists, nested lists, tables and links were used successfully to build a course
-information page.
