@@ -1,17 +1,11 @@
-======================================================================
 EXPERIMENT NO. : 2
 TITLE          : Basic HTML5 Personal Profile Webpage
-SUBJECT        : Internet and Web Technology (IWT)
-CODE FILE      : 02_personal_profile.html
-======================================================================
 
-AIM
----
-To create a basic HTML5 webpage for a personal profile demonstrating document
+AIM --- To create a basic HTML5 webpage for a personal profile demonstrating document
 structure, headings, paragraphs, text formatting, comments and hyperlinks.
 
 CONCEPT / THEORY
-----------------
+
   - Every HTML5 page starts with <!DOCTYPE html> and has <html>, <head> and
     <body>.
   - Headings <h1>-<h6> give a hierarchy; <p> makes paragraphs; <ul>/<li>
@@ -26,21 +20,8 @@ TAGS / PROPERTIES USED
 <!DOCTYPE>, <html lang>, <meta charset>, <meta viewport>, <title>, <h1>, <h2>,
 <p>, <ul>, <li>, <strong>, <b>, <i>, <u>, <hr>, <a>, comments
 
-DESCRIPTION OF THE CODE / PROCEDURE
------------------------------------
+DESCRIPTION OF THE CODE / PROCEDURE ---
 The page has sections for Personal Profile, Academic Information (10th and
 12th), Currently Pursuing Degree, About Me (formatted text) and Useful Links
 (external hyperlinks).
 
-USE / APPLICATIONS
-------------------
-Basis of every website; personal portfolio / resume pages.
-
-HOW TO RUN / NOTES
-------------------
-Open the .html file in any browser.
-
-CONCLUSION
-----------
-A basic HTML5 personal profile page was created using the core document
-structure and text elements.
