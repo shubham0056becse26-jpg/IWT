@@ -1,17 +1,10 @@
-======================================================================
 EXPERIMENT NO. : 17
 TITLE          : CSS Transforms, Transitions and Keyframe Animations
-SUBJECT        : Internet and Web Technology (IWT)
-CODE FILE      : 17_css_transforms_transitions_animations.html
-======================================================================
 
-AIM
----
-To develop a website by applying CSS transforms, transitions and keyframe
+AIM --- To develop a website by applying CSS transforms, transitions and keyframe
 animations to images, buttons, cards and other interface elements.
 
-CONCEPT / THEORY
-----------------
+CONCEPT / THEORY ---
   - transform changes an element's shape/position: translate, scale, rotate.
   - transition makes a change smooth over time (e.g. transition: transform
     .4s).
@@ -19,27 +12,10 @@ CONCEPT / THEORY
     runs it (duration, iteration-count, direction, timing-function).
   - These make pages interactive without JavaScript.
 
-TAGS / PROPERTIES USED
-----------------------
-transform (translateY, scale, translateX, rotate), transition, @keyframes,
+TAGS / PROPERTIES USED --- transform (translateY, scale, translateX, rotate), transition, @keyframes,
 animation (infinite, alternate, ease-in-out), :hover, box-shadow
 
-DESCRIPTION OF THE CODE / PROCEDURE
------------------------------------
-A card that lifts and grows on hover, a button that changes colour and scales
+DESCRIPTION OF THE CODE / PROCEDURE --- A card that lifts and grows on hover, a button that changes colour and scales
 on hover, and an orange box that moves and rotates continuously back and
 forth.
 
-USE / APPLICATIONS
-------------------
-Hover effects, loaders, banners, attention-grabbing buttons, UI micro-
-interactions.
-
-HOW TO RUN / NOTES
-------------------
-Hover over the card and button; the orange box animates automatically.
-
-CONCLUSION
-----------
-Transforms, transitions and keyframe animations were applied to interface
-elements.
