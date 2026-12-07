@@ -1,43 +1,18 @@
-======================================================================
 EXPERIMENT NO. : 18
 TITLE          : Web Page Layout using Bootstrap Grid System and Utility Classes
-SUBJECT        : Internet and Web Technology (IWT)
-CODE FILE      : 18_bootstrap_grid_utilities.html
-======================================================================
 
-AIM
----
-To develop a web page layout using the Bootstrap Grid System and utility
+AIM --- To develop a web page layout using the Bootstrap Grid System and utility
 classes.
 
-CONCEPT / THEORY
-----------------
+CONCEPT / THEORY ---
   - Bootstrap is a CSS framework with ready-made classes, linked via CDN.
   - Grid system: .container > .row > .col-*; 12 columns per row. col-12 col-
     md-6 col-lg-4 = 1 column on phones, 2 on medium, 3 on large screens.
   - Utility classes give quick styling: bg-primary, text-white, p-4, my-4,
     text-center, rounded, border, alert alert-success, g-3 (gutters).
 
-TAGS / PROPERTIES USED
-----------------------
-Bootstrap 5.3.3 (CDN), container, row, col-12/md-6/lg-4, g-3, bg-*, text-*,
+TAGS / PROPERTIES USED --- Bootstrap 5.3.3 (CDN), container, row, col-12/md-6/lg-4, g-3, bg-*, text-*,
 p-*, m-*, border, rounded, alert, h-100
 
-DESCRIPTION OF THE CODE / PROCEDURE
------------------------------------
-College Department page with a header and three department boxes (CSE, ECE,
+DESCRIPTION OF THE CODE / PROCEDURE --- College Department page with a header and three department boxes (CSE, ECE,
 ME) that rearrange based on screen size, followed by an alert message.
-
-USE / APPLICATIONS
-------------------
-Fast development of responsive layouts for dashboards, landing pages and admin
-panels.
-
-HOW TO RUN / NOTES
-------------------
-Needs an internet connection to load Bootstrap from the CDN.
-
-CONCLUSION
-----------
-A responsive layout was built quickly using the Bootstrap grid and utility
-classes.
