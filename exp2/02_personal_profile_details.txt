@@ -4,8 +4,7 @@ TITLE          : Basic HTML5 Personal Profile Webpage
 AIM --- To create a basic HTML5 webpage for a personal profile demonstrating document
 structure, headings, paragraphs, text formatting, comments and hyperlinks.
 
-CONCEPT / THEORY
-
+CONCEPT / THEORY ---
   - Every HTML5 page starts with <!DOCTYPE html> and has <html>, <head> and
     <body>.
   - Headings <h1>-<h6> give a hierarchy; <p> makes paragraphs; <ul>/<li>
@@ -15,9 +14,7 @@ CONCEPT / THEORY
   - Hyperlinks use <a href="">; target="_blank" opens the link in a new tab.
   - Inline CSS (style="color: blue;") was used to colour headings.
 
-TAGS / PROPERTIES USED
-----------------------
-<!DOCTYPE>, <html lang>, <meta charset>, <meta viewport>, <title>, <h1>, <h2>,
+TAGS / PROPERTIES USED --- <!DOCTYPE>, <html lang>, <meta charset>, <meta viewport>, <title>, <h1>, <h2>,
 <p>, <ul>, <li>, <strong>, <b>, <i>, <u>, <hr>, <a>, comments
 
 DESCRIPTION OF THE CODE / PROCEDURE ---
