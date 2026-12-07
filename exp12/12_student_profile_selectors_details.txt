@@ -1,17 +1,10 @@
-======================================================================
 EXPERIMENT NO. : 12
 TITLE          : Student Profile using CSS Selectors, Specificity and Inheritance
-SUBJECT        : Internet and Web Technology (IWT)
-CODE FILE      : 12_student_profile_selectors.html
-======================================================================
 
-AIM
----
-To create a student profile webpage demonstrating element, class, ID,
+AIM --- To create a student profile webpage demonstrating element, class, ID,
 attribute and combined selectors along with specificity and inheritance.
 
-CONCEPT / THEORY
-----------------
+CONCEPT / THEORY ---
   - Element selector (body, h2), Class selector (.profile), ID selector
     (#name), Attribute selector (a[target="_blank"]), Combined/descendant
     selector (.profile p).
@@ -21,27 +14,9 @@ CONCEPT / THEORY
     parent to child automatically.
   - border-radius: 50% makes the image circular; box-shadow adds a shadow.
 
-TAGS / PROPERTIES USED
-----------------------
-CSS selectors (element, class, id, attribute, descendant), specificity,
+TAGS / PROPERTIES USED --- CSS selectors (element, class, id, attribute, descendant), specificity,
 inheritance, border-radius, box-shadow, margin: auto
 
-DESCRIPTION OF THE CODE / PROCEDURE
------------------------------------
-A centred profile card with photo, name, course, personal details (roll no,
+DESCRIPTION OF THE CODE / PROCEDURE --- A centred profile card with photo, name, course, personal details (roll no,
 university, email), hobbies, an external link styled red by the attribute
 selector and a Contact button.
-
-USE / APPLICATIONS
-------------------
-Writing clean, targeted CSS in real projects and understanding why a style is
-or is not applied.
-
-HOW TO RUN / NOTES
-------------------
-Keep photo.png in the same folder for the profile picture.
-
-CONCLUSION
-----------
-All major CSS selectors, specificity and inheritance were demonstrated in one
-page.
