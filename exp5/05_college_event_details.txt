@@ -1,17 +1,10 @@
-======================================================================
 EXPERIMENT NO. : 5
 TITLE          : College Event Webpage with Image, Audio and Video
-SUBJECT        : Internet and Web Technology (IWT)
-CODE FILE      : 05_college_event.html
-======================================================================
 
-AIM
----
-To create a college event webpage incorporating images, audio and video using
+AIM --- To create a college event webpage incorporating images, audio and video using
 appropriate HTML5 elements and attributes.
 
-CONCEPT / THEORY
-----------------
+CONCEPT / THEORY ---
   - <img> shows images; src = path, alt = alternate text, width = size.
   - <audio controls> adds an audio player; <video controls> adds a video
     player.
