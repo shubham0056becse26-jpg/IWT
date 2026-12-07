@@ -1,17 +1,11 @@
-======================================================================
 EXPERIMENT NO. : 14
 TITLE          : Responsive Food Menu using CSS Flexbox
-SUBJECT        : Internet and Web Technology (IWT)
-CODE FILE      : 14_flexbox_food_menu.html
-======================================================================
 
-AIM
----
-To develop a responsive food menu or product catalogue using CSS Flexbox for
+
+AIM --- To develop a responsive food menu or product catalogue using CSS Flexbox for
 alignment, spacing, direction, wrapping and sizing.
 
-CONCEPT / THEORY
-----------------
+CONCEPT / THEORY ---
   - Flexbox is a one-dimensional layout system: set display: flex on the
     container.
   - justify-content = alignment along the main axis; align-items = alignment
@@ -21,24 +15,9 @@ CONCEPT / THEORY
   - flex: 1 1 220px (grow shrink basis) with max-width lets cards resize
     automatically.
 
-TAGS / PROPERTIES USED
-----------------------
-display: flex, flex-wrap, justify-content, align-items, gap, flex (shorthand),
+TAGS / PROPERTIES USED --- display: flex, flex-wrap, justify-content, align-items, gap, flex (shorthand),
 max-width, box-shadow, <article>, <header>, <main>
 
-DESCRIPTION OF THE CODE / PROCEDURE
------------------------------------
-College Food Corner page with four item cards (Pizza, Burger, Sandwich, Cold
+DESCRIPTION OF THE CODE / PROCEDURE --- College Food Corner page with four item cards (Pizza, Burger, Sandwich, Cold
 Coffee) that sit in a row on wide screens and wrap on smaller screens.
 
-USE / APPLICATIONS
-------------------
-Menus, product catalogues, navigation bars, card layouts, centring content.
-
-HOW TO RUN / NOTES
-------------------
-Resize the browser window to see the cards wrap.
-
-CONCLUSION
-----------
-A responsive card layout was created with Flexbox properties.
