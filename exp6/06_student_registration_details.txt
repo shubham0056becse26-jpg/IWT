@@ -1,17 +1,10 @@
-======================================================================
 EXPERIMENT NO. : 6
 TITLE          : Student Registration Form
-SUBJECT        : Internet and Web Technology (IWT)
-CODE FILE      : 06_student_registration.html
-======================================================================
 
-AIM
----
-To create an HTML5 registration form using text fields, password fields, radio
+AIM --- To create an HTML5 registration form using text fields, password fields, radio
 buttons, checkboxes, dropdown lists, text areas and buttons.
 
-CONCEPT / THEORY
-----------------
+CONCEPT / THEORY ----
   - <form> collects user input; action = where data goes, method = how
     (get/post).
   - <input type="text|password|radio|checkbox">; radio buttons share one
@@ -20,26 +13,9 @@ CONCEPT / THEORY
     text.
   - Buttons: type="submit" sends the form, type="reset" clears it.
 
-TAGS / PROPERTIES USED
-----------------------
-<form>, <input>, <select>, <option>, <textarea>, <button>, attributes: name,
+TAGS / PROPERTIES USED ---- <form>, <input>, <select>, <option>, <textarea>, <button>, attributes: name,
 type, value, rows, cols, action, method
 
-DESCRIPTION OF THE CODE / PROCEDURE
------------------------------------
+DESCRIPTION OF THE CODE / PROCEDURE -----
 Form fields: Name, Password, Gender (radio), Hobbies (checkbox), Course
 (dropdown), Address (textarea), with Submit and Reset buttons.
-
-USE / APPLICATIONS
-------------------
-Sign-up, login, admission, feedback and survey forms on any website.
-
-HOW TO RUN / NOTES
-------------------
-Open the .html file; data is not sent anywhere because action="#" (no
-backend).
-
-CONCLUSION
-----------
-A complete student registration form was created using the common HTML5 form
-controls.
