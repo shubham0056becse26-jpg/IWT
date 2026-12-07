@@ -1,43 +1,21 @@
-======================================================================
 EXPERIMENT NO. : 13
 TITLE          : Product/Service Card using the CSS Box Model
-SUBJECT        : Internet and Web Technology (IWT)
-CODE FILE      : 13_product_service_card.html
-======================================================================
 
-AIM
----
-To design a product/service card layout using margins, padding, borders,
+AIM --- To design a product/service card layout using margins, padding, borders,
 backgrounds, width, height and the CSS box-sizing property.
 
-CONCEPT / THEORY
-----------------
+CONCEPT / THEORY ---
   - Box model: every element = content + padding + border + margin.
   - box-sizing: border-box includes padding and border inside the
     width/height, so sizes are predictable.
   - margin: 30px auto centres a fixed-width block.
   - border-radius rounds corners; background sets the colour.
 
-TAGS / PROPERTIES USED
-----------------------
-* { box-sizing: border-box }, width, height, margin, padding, border, border-
+TAGS / PROPERTIES USED --- * { box-sizing: border-box }, width, height, margin, padding, border, border-
 radius, background, display: grid + place-items: center, role="img" with aria-
 label
 
-DESCRIPTION OF THE CODE / PROCEDURE
------------------------------------
+DESCRIPTION OF THE CODE / PROCEDURE ---
 A 320px wide Student Laptop card with an emoji image area, title, description,
 price and a View Details button.
 
-USE / APPLICATIONS
-------------------
-E-commerce product listings, pricing cards, profile cards.
-
-HOW TO RUN / NOTES
-------------------
-Open the .html file in any browser.
-
-CONCLUSION
-----------
-A product card was designed and the box model and box-sizing were
-demonstrated.
