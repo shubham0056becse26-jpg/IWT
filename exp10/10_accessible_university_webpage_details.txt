@@ -15,17 +15,9 @@ CONCEPT / THEORY ---
   - Semantic elements and real links/buttons are keyboard focusable (Tab
     key) by default.
 
-TAGS / PROPERTIES USED
-----------------------
-<header>, <nav aria-label>, <main>, <section>, <img alt>, <label for>, id,
+TAGS / PROPERTIES USED --- <header>, <nav aria-label>, <main>, <section>, <img alt>, <label for>, id,
 <input required>, <select>, <footer>, lang
 
 DESCRIPTION OF THE CODE / PROCEDURE ---- Chitkara University page with accessible navigation, an image with alt text,
 and a registration form whose fields all have labels connected by for/id.
 
-
-
-CONCLUSION
-----------
-An accessible webpage with proper labels, alt text and keyboard-friendly
-structure was created.
