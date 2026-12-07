@@ -1,18 +1,11 @@
-======================================================================
 EXPERIMENT NO. : 21
 TITLE          : Responsive College Event Page: Cross-browser Testing and Optimization
-SUBJECT        : Internet and Web Technology (IWT)
-CODE FILE      : 21_responsive_event_optimization.html
-======================================================================
 
-AIM
----
-To test a responsive college event webpage on different browsers and screen
+AIM --- To test a responsive college event webpage on different browsers and screen
 sizes, identify compatibility issues, and optimize its images, CSS and media
 resources to improve performance.
 
-CONCEPT / THEORY
-----------------
+CONCEPT / THEORY ---
   - Cross-browser testing: check the page in Chrome, Edge, Firefox, Safari
     and different device sizes (DevTools device mode).
   - Image optimization: loading="lazy" loads images only when needed;
@@ -23,26 +16,9 @@ CONCEPT / THEORY
   - <figure> and <figcaption> describe images semantically; alt text helps
     accessibility.
 
-TAGS / PROPERTIES USED
-----------------------
-loading="lazy", object-fit, CSS Grid auto-fit/minmax, <figure>, <figcaption>,
+TAGS / PROPERTIES USED --- loading="lazy", object-fit, CSS Grid auto-fit/minmax, <figure>, <figcaption>,
 alt, max-width, vw units
 
-DESCRIPTION OF THE CODE / PROCEDURE
------------------------------------
-Annual College Event page with banner and a three-image gallery (Conference,
+DESCRIPTION OF THE CODE / PROCEDURE --- Annual College Event page with banner and a three-image gallery (Conference,
 Live Music, Student Activities) that adapts to screen size.
 
-USE / APPLICATIONS
-------------------
-Improving page speed and compatibility of real websites (better user
-experience and SEO).
-
-HOW TO RUN / NOTES
-------------------
-Needs internet because the sample images are loaded from Unsplash.
-
-CONCLUSION
-----------
-The page was tested on different screens/browsers and optimized for
-performance using lazy loading and responsive images.
