@@ -1,18 +1,11 @@
-======================================================================
 EXPERIMENT NO. : 9
 TITLE          : Student Portal with Navigation, Sections, Forms and Feedback
-SUBJECT        : Internet and Web Technology (IWT)
-CODE FILE      : 09_student_portal.html
-======================================================================
 
-AIM
----
-To create a college/student portal webpage with a well-organized navigation
+AIM --- To create a college/student portal webpage with a well-organized navigation
 menu, clearly structured content sections, buttons, forms and feedback
 messages, applying basic UI/UX principles.
 
-CONCEPT / THEORY
-----------------
+CONCEPT / THEORY ---
   - UI/UX principles: consistency, clear navigation, grouping of related
     content, clear labels, simple forms and immediate feedback.
   - The page is divided into sections (Academic Info, Courses, Feedback)
@@ -22,25 +15,8 @@ CONCEPT / THEORY
   - placeholder gives a hint inside the field; required gives feedback if
     the field is empty.
 
-TAGS / PROPERTIES USED
-----------------------
-<a href="#id">, <div id>, <table>, <form>, <label>, <select>, <input
+TAGS / PROPERTIES USED --- <a href="#id">, <div id>, <table>, <form>, <label>, <select>, <input
 placeholder required>, <button>, <hr>
 
-DESCRIPTION OF THE CODE / PROCEDURE
------------------------------------
-Dashboard with a welcome section (name, roll number, semester, attendance), a
+DESCRIPTION OF THE CODE / PROCEDURE ---- Dashboard with a welcome section (name, roll number, semester, attendance), a
 course table and a Helpdesk & Feedback form.
-
-USE / APPLICATIONS
-------------------
-University portals, ERP / LMS dashboards, helpdesk pages.
-
-HOW TO RUN / NOTES
-------------------
-Open the .html file in any browser.
-
-CONCLUSION
-----------
-A simple, consistent and easy-to-navigate student portal was built applying
-basic UI/UX principles.
