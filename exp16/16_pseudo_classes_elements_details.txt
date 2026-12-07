@@ -1,44 +1,20 @@
-======================================================================
 EXPERIMENT NO. : 16
 TITLE          : Pseudo-classes and Pseudo-elements
-SUBJECT        : Internet and Web Technology (IWT)
-CODE FILE      : 16_pseudo_classes_elements.html
-======================================================================
 
-AIM
----
-To develop a webpage with pseudo-classes and pseudo-elements, and use ::before
+AIM --- To develop a webpage with pseudo-classes and pseudo-elements, and use ::before
 and ::after to insert decorative or functional content without modifying HTML.
 
-CONCEPT / THEORY
-----------------
+CONCEPT / THEORY ---
   - Pseudo-class = a special state of an element: :hover, :focus, :first-
     child, :nth-child(even).
   - Pseudo-element = a part of an element: ::before and ::after insert
     generated content using the content property.
   - They add effects and decoration without extra HTML.
 
-TAGS / PROPERTIES USED
-----------------------
-a:hover, a:focus, li:first-child, li:nth-child(even), ::before, ::after,
+TAGS / PROPERTIES USED --- a:hover, a:focus, li:first-child, li:nth-child(even), ::before, ::after,
 content, outline
 
-DESCRIPTION OF THE CODE / PROCEDURE
------------------------------------
-Navigation links change colour on hover and show an outline on focus; the
+DESCRIPTION OF THE CODE / PROCEDURE --- Navigation links change colour on hover and show an outline on focus; the
 first list item is green and even items have a background; the note paragraph
 gets 'NOTE:' before and a tick after, and the heading gets an underline bar
 using ::after.
-
-USE / APPLICATIONS
-------------------
-Hover effects, menus, icons, badges, decorative lines, striped tables.
-
-HOW TO RUN / NOTES
-------------------
-Hover over the links and press Tab to see the effects.
-
-CONCLUSION
-----------
-Pseudo-classes and ::before/::after were used to style and add content without
-changing HTML.
