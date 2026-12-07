@@ -1,17 +1,10 @@
-======================================================================
 EXPERIMENT NO. : 11
 TITLE          : Styling a Webpage with Inline, Internal and External CSS
-SUBJECT        : Internet and Web Technology (IWT)
-CODE FILE      : 11_css_styling.html
-======================================================================
 
-AIM
----
-To create a webpage and style it using inline, internal and external CSS,
+AIM --- To create a webpage and style it using inline, internal and external CSS,
 demonstrating selectors, colors, units, typography and basic text styling.
 
-CONCEPT / THEORY
-----------------
+CONCEPT / THEORY ---
   - CSS (Cascading Style Sheets) controls the look of HTML.
   - Three ways: Inline (style attribute on a tag), Internal (<style> in
     <head>), External (separate .css file linked with <link
@@ -21,25 +14,9 @@ CONCEPT / THEORY
   - Typography: font-family, font-size, color, text-align; spacing: margin,
     padding.
 
-TAGS / PROPERTIES USED
-----------------------
-<style>, selectors body/.container/h1/h2/p/button, properties: font-family,
+TAGS / PROPERTIES USED --- <style>, selectors body/.container/h1/h2/p/button, properties: font-family,
 color, font-size, background-color, height, text-align, margin, padding
 
-DESCRIPTION OF THE CODE / PROCEDURE
------------------------------------
-Engineering College page with a grey centred container, purple heading, About
+DESCRIPTION OF THE CODE / PROCEDURE --- Engineering College page with a grey centred container, purple heading, About
 Us text and a styled button. This file uses internal CSS; the same rules can
 be moved into a .css file for external CSS.
-
-USE / APPLICATIONS
-------------------
-Every website; separating style from content makes sites easier to maintain.
-
-HOW TO RUN / NOTES
-------------------
-Open the .html file in any browser.
-
-CONCLUSION
-----------
-Selectors, colours, units and typography were applied using CSS.
